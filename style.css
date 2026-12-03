@@ -98,3 +98,5 @@ footer a{color:var(--muted)}
  .final{padding:44px 24px}
  section{padding:72px 0}
 }
+
+.hero h1 .kw{display:block;font-family:"Inter",system-ui,sans-serif;font-weight:600;font-size:clamp(15px,1.7vw,19px);letter-spacing:0;line-height:1.4;color:var(--muted);margin-top:18px}

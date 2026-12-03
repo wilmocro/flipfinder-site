@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wilmocro.github.io/flipfinder-site/sitemap.xml
