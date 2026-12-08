@@ -100,3 +100,12 @@ footer a{color:var(--muted)}
 }
 
 .hero h1 .kw{display:block;font-family:"Inter",system-ui,sans-serif;font-weight:600;font-size:clamp(15px,1.7vw,19px);letter-spacing:0;line-height:1.4;color:var(--muted);margin-top:18px}
+
+.tipgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:760px}
+.tipfig{margin:0;background:var(--card);border:2px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.tipfig.good{border-color:#2EA043}.tipfig.bad{border-color:#D63031}
+.tipfig img{display:block;width:100%;height:auto}
+.tipfig figcaption{padding:14px 16px;font-size:15px;color:var(--muted)}
+.tiplist{max-width:760px;margin:28px 0 0 20px;color:var(--muted)}
+.tiplist li{margin:6px 0}
+@media(max-width:600px){.tipgrid{grid-template-columns:1fr}}
